@@ -1,18 +1,18 @@
-# Smoke Monkey Canvas 🐒
+# Smoke Monkey Canvas — Local-First Visual Multi-Agent AI & MCP Workspace 🐒
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RajdeepDevelopment/smoke-monkey-canvas/main/docs/assets/smoke-monkey-banner.png" alt="Smoke Monkey Canvas — Spatial Multi-Agent Workspace" width="100%" />
+  <img src="https://raw.githubusercontent.com/RajdeepDevelopment/smoke-monkey-canvas/main/docs/assets/smoke-monkey-banner.png" alt="Smoke Monkey Canvas — Local-First Visual Multi-Agent AI and MCP Workspace" width="100%" />
 </p>
 
-> **The visual, spatial multi-agent workspace for [Smoke Monkey Harness](https://github.com/RajdeepDevelopment/smoke-monkey-harness).**
-> Deploy, schedule, and chat with unlimited autonomous AI agents on an infinite canvas — all running locally with zero cloud lock-in.
-> 🌐 **Official Website & Live Simulator:** [https://smokemonkey.in](https://smokemonkey.in)
+> **Open-source TypeScript visual multi-agent swarm canvas and Model Context Protocol (MCP) workspace built on [Smoke Monkey Harness](https://github.com/RajdeepDevelopment/smoke-monkey-harness).**
+> Deploy, cron-schedule, and orchestrate autonomous AI agents locally on an infinite spatial canvas with `node:sqlite` persistence and zero cloud lock-in.
+> 🌐 **Project Portal:** [rajdeepdevelopment.github.io/smoke-monkey-canvas](https://rajdeepdevelopment.github.io/smoke-monkey-canvas/) · **Harness & Simulator:** [smokemonkey.in/solutions/multi-agent-swarm-canvas](https://smokemonkey.in/solutions/multi-agent-swarm-canvas)
 
-[![Version](https://img.shields.io/badge/version-1.3.2-blue.svg)](https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases)
+[![Version](https://img.shields.io/badge/version-1.4.1-blue.svg)](https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases)
 [![License](https://img.shields.io/badge/license-Sustainable%20Use-orange.svg)](LICENSE.md)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D22.0.0-brightgreen.svg)](https://nodejs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-blue.svg)](https://www.typescriptlang.org/)
-[![npm](https://img.shields.io/badge/smoke--monkey--harness-1.3.1-red.svg)](https://www.npmjs.com/package/smoke-monkey-harness)
+[![npm](https://img.shields.io/badge/npm-%40smoke--monkey%2Fcanvas-cb3837.svg?logo=npm)](https://www.npmjs.com/package/@smoke-monkey/canvas)
 [![Docker Hub](https://img.shields.io/docker/pulls/rajdeepsadhu/smoke-monkey-canvas?logo=docker&label=Docker%20Hub)](https://hub.docker.com/r/rajdeepsadhu/smoke-monkey-canvas)
 
 <p align="center">
@@ -29,23 +29,21 @@
 
 ## 🚀 Download Desktop App (1-Click Install)
 
-Download the standalone native desktop application for offline privacy and local execution:
+Download the standalone native Tauri desktop application for offline privacy and local execution:
 
 | Platform | Download Link | Type | Status |
 |:---|:---|:---|:---|
-| **🍏 macOS (Apple Silicon M1/M2/M3/M4)** | [**⬇️ Download .dmg**](https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.3.2/Smoke-Monkey-Canvas-1.3.2-mac-arm64.dmg) | Drag-and-Drop Disk Image (~11 MB) | **Latest v1.3.2** |
-| **🍏 macOS (Portable Archive)** | [**⬇️ Download .zip**](https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.3.2/Smoke-Monkey-Canvas-1.3.2-mac-arm64.zip) | Standalone Application (~10 MB) | **Latest v1.3.2** |
-| **🪟 Windows (10 / 11 64-bit)** | [**⬇️ Download .exe**](https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/latest/download/Smoke-Monkey-Canvas-x64-setup.exe) / [Install Script](install-windows.ps1) | NSIS Installer & PowerShell | **Available** |
-| **🐧 Linux (Universal x86_64)** | [**⬇️ Download .AppImage**](https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/latest/download/Smoke-Monkey-Canvas-amd64.AppImage) / [Install Script](install-linux.sh) | AppImage & DEB | **Available** |
+| **🍏 macOS (Apple Silicon)** | [**⬇️ Download .dmg**](https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.4.1/Smoke.Monkey.Canvas_1.4.1_aarch64.dmg) | Apple Silicon Disk Image (`aarch64`) | **Latest v1.4.1** |
+| **🍏 macOS (App Archive)** | [**⬇️ Download .app.tar.gz**](https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.4.1/Smoke.Monkey.Canvas_aarch64.app.tar.gz) | Standalone App Bundle | **Latest v1.4.1** |
+| **🪟 Windows (10 / 11 64-bit)** | [**⬇️ Download .exe**](https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.4.1/Smoke.Monkey.Canvas_1.4.1_x64-setup.exe) / [`.msi`](https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.4.1/Smoke.Monkey.Canvas_1.4.1_x64_en-US.msi) / [Install Script](install-windows.ps1) | NSIS, MSI &amp; PowerShell | **Latest v1.4.1** |
+| **🐧 Linux (x86_64)** | [**⬇️ Download .AppImage**](https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.4.1/Smoke.Monkey.Canvas_1.4.1_amd64.AppImage) / [`.deb`](https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.4.1/Smoke.Monkey.Canvas_1.4.1_amd64.deb) / [`.rpm`](https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.4.1/Smoke.Monkey.Canvas-1.4.1-1.x86_64.rpm) | AppImage, DEB, RPM &amp; [Script](install-linux.sh) | **Latest v1.4.1** |
 
-> 🌐 **Prefer the web browser or full download portal?** Visit the **[Desktop Download Portal](https://rajdeepdevelopment.github.io/smoke-monkey-canvas/download.html)** or run instant NPX: `npx smoke-monkey-canvas`
+> 🌐 **Prefer the web browser or full download portal?** Visit the **[Desktop Download Portal](https://rajdeepdevelopment.github.io/smoke-monkey-canvas/download.html)** or launch via NPX: `npx @smoke-monkey/canvas start`
 
 
 ## What is Smoke Monkey Canvas?
 
-**Smoke Monkey Canvas** is a standalone, portable visual workspace that lets you create, configure, and run multiple AI agents simultaneously on an infinite drag-and-drop canvas. Each agent has its own system prompt, model provider, cron schedule, MCP server integrations, skills library, working directory, and persistent multi-turn chat history.
-
-It is built on top of **[smoke-monkey-harness](https://github.com/RajdeepDevelopment/smoke-monkey-harness)** — the open-source TypeScript AI agent runtime — and adds a production-grade local UI to orchestrate it visually.
+**Smoke Monkey Canvas** (`@smoke-monkey/canvas`) is a local-first, self-hosted visual workspace and GUI orchestrator for autonomous AI agents. Built in TypeScript on top of **[smoke-monkey-harness](https://github.com/RajdeepDevelopment/smoke-monkey-harness)**, it lets developers create, organize, and run multi-agent AI swarms simultaneously on an infinite drag-and-drop canvas. Each agent node maintains its own system prompt, LLM provider (Ollama, Anthropic Claude, OpenAI, Google Gemini, NVIDIA NIM, Groq, DeepSeek), cron schedule, stdio/SSE Model Context Protocol (MCP) servers, reusable skills, working directory, and persistent multi-turn SQLite chat history.
 
 ### Why Canvas?
 
@@ -452,12 +450,34 @@ We welcome contributions! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before 
 
 ---
 
-## Related Projects
+## Use Canvas as an MCP Server (`canvas-mcp`)
 
-| Project | Description |
-|---------|-------------|
-| [smoke-monkey-harness](https://github.com/RajdeepDevelopment/smoke-monkey-harness) | The underlying AI agent runtime this is built on |
-| [@smoke-monkey/ui](https://www.npmjs.com/package/@smoke-monkey/ui) | The streaming chat UI component library |
+External coding assistants (**Claude Code**, **Cursor**, **Antigravity**) can spawn agents, organize spatial zones, attach MCP tools, and delegate tasks directly on your canvas via stdio MCP:
+
+```json
+{
+  "mcpServers": {
+    "smoke-monkey-canvas": {
+      "command": "npx",
+      "args": ["-y", "@smoke-monkey/canvas", "mcp"]
+    }
+  }
+}
+```
+
+---
+
+## Related Projects & Official Links
+
+| Resource | Link |
+|----------|------|
+| **Documentation & Overview Portal** | [rajdeepdevelopment.github.io/smoke-monkey-canvas](https://rajdeepdevelopment.github.io/smoke-monkey-canvas/) |
+| **Desktop App Downloads** | [rajdeepdevelopment.github.io/smoke-monkey-canvas/download.html](https://rajdeepdevelopment.github.io/smoke-monkey-canvas/download.html) |
+| **Cloud & Docker Deploy Guide** | [rajdeepdevelopment.github.io/smoke-monkey-canvas/deploy.html](https://rajdeepdevelopment.github.io/smoke-monkey-canvas/deploy.html) |
+| **npm Package (`@smoke-monkey/canvas`)** | [npmjs.com/package/@smoke-monkey/canvas](https://www.npmjs.com/package/@smoke-monkey/canvas) |
+| **Docker Hub Image** | [hub.docker.com/r/rajdeepsadhu/smoke-monkey-canvas](https://hub.docker.com/r/rajdeepsadhu/smoke-monkey-canvas) |
+| **smoke-monkey-harness** | [github.com/RajdeepDevelopment/smoke-monkey-harness](https://github.com/RajdeepDevelopment/smoke-monkey-harness) ([smokemonkey.in](https://smokemonkey.in/solutions/multi-agent-swarm-canvas)) |
+| **@smoke-monkey/ui** | [npmjs.com/package/@smoke-monkey/ui](https://www.npmjs.com/package/@smoke-monkey/ui) |
 
 ---
 

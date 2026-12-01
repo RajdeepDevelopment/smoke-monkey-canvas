@@ -1,0 +1,19 @@
+# Smoke Monkey Canvas
+
+> Local-first visual multi-agent AI workspace and Model Context Protocol (MCP) orchestrator built in TypeScript on top of Smoke Monkey Harness, with zero-native-dependency SQLite persistence (`node:sqlite`), isolated cron scheduling, and native desktop apps.
+
+## Core Pages
+- [Overview & Architecture](https://rajdeepdevelopment.github.io/smoke-monkey-canvas/): Product overview, visual comparison, NPX/Docker/MCP quick start, supported LLM providers, and FAQ.
+- [Download Desktop App](https://rajdeepdevelopment.github.io/smoke-monkey-canvas/download.html): Native Tauri v1.4.1 installers for macOS (Apple Silicon .dmg), Windows (.exe / .msi), and Linux (.AppImage / .deb / .rpm).
+- [Cloud & Self-Hosted Deployment](https://rajdeepdevelopment.github.io/smoke-monkey-canvas/deploy.html): Render Blueprint, Railway, DigitalOcean Droplet + Caddy TLS, Northflank, and Docker Compose guides.
+
+## Ecosystem & Packages
+- [GitHub Repository](https://github.com/RajdeepDevelopment/smoke-monkey-canvas): Source code, REST/WebSocket server, React spatial canvas, and Tauri desktop shell.
+- [npm Package (@smoke-monkey/canvas)](https://www.npmjs.com/package/@smoke-monkey/canvas): CLI (`npx @smoke-monkey/canvas start`) and MCP stdio server (`npx @smoke-monkey/canvas mcp`).
+- [Docker Hub Image](https://hub.docker.com/r/rajdeepsadhu/smoke-monkey-canvas): Multi-arch (`linux/amd64`, `linux/arm64`) container image.
+- [Smoke Monkey Harness](https://smokemonkey.in/solutions/multi-agent-swarm-canvas): Underlying TypeScript agent runtime and state machine.
+
+## Key Facts
+- Runtime: Node.js 22+ (`node:sqlite`), Express, WebSocket (`/ws`), React + Vite, Tauri 2.
+- Default bind: `127.0.0.1:3333` with per-install bearer token authentication.
+- License: Sustainable Use License (free for personal, research, and internal business use).

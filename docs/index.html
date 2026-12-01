@@ -3,100 +3,103 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Smoke Monkey Canvas | Autonomous Spatial Multi-Agent AI Workspace</title>
-  
+  <title>Smoke Monkey Canvas — Local-First Visual Multi-Agent AI &amp; MCP Workspace</title>
+
   <!-- SEO Primary Meta Tags -->
-  <meta name="title" content="Smoke Monkey Canvas | Autonomous Spatial Multi-Agent AI Workspace" />
-  <meta name="description" content="Deploy, orchestrate, and chat with autonomous AI agents on an infinite spatial canvas. Built on Smoke Monkey Harness with local SQLite persistence, MCP server integrations, and zero cloud lock-in." />
-  <meta name="keywords" content="smoke monkey canvas, ai agents, multi-agent workspace, spatial canvas, smoke monkey harness, model context protocol, mcp servers, autonomous agents, local llm workspace, npx smoke-monkey-canvas" />
-  <meta name="author" content="RajdeepDevelopment" />
+  <meta name="title" content="Smoke Monkey Canvas — Local-First Visual Multi-Agent AI &amp; MCP Workspace" />
+  <meta name="description" content="Open-source TypeScript visual workspace for orchestrating autonomous AI agent swarms on an infinite spatial canvas. Includes local SQLite persistence, visual MCP client, cron scheduling, and native desktop apps." />
+  <meta name="keywords" content="Smoke Monkey Canvas, visual multi-agent workspace, multi-agent swarm canvas, model context protocol gui, local mcp client, self-hosted ai agent studio, typescript agent runtime, cron scheduled ai agents, sqlite persistent agent chat, npx @smoke-monkey/canvas, smoke monkey harness" />
+  <meta name="author" content="Rajdeep Sadhu (RajdeepDevelopment)" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <meta name="theme-color" content="#0b0f19" />
+  <meta name="theme-color" content="#07090e" />
   <link rel="canonical" href="https://rajdeepdevelopment.github.io/smoke-monkey-canvas/" />
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://rajdeepdevelopment.github.io/smoke-monkey-canvas/" />
-  <meta property="og:title" content="Smoke Monkey Canvas | Autonomous Spatial Multi-Agent AI Workspace" />
-  <meta property="og:description" content="Deploy, orchestrate, and chat with autonomous AI agents on an infinite spatial canvas. Built on Smoke Monkey Harness with local SQLite persistence and MCP servers." />
+  <meta property="og:title" content="Smoke Monkey Canvas — Local-First Visual Multi-Agent AI &amp; MCP Workspace" />
+  <meta property="og:description" content="Orchestrate autonomous AI agent swarms on an infinite canvas with local SQLite persistence, visual MCP server management, cron scheduling, and native desktop apps." />
   <meta property="og:image" content="https://rajdeepdevelopment.github.io/smoke-monkey-canvas/assets/smoke-monkey-banner.png" />
-  <meta property="og:image:width" content="1280" />
-  <meta property="og:image:height" content="720" />
+  <meta property="og:image:width" content="1376" />
+  <meta property="og:image:height" content="768" />
+  <meta property="og:image:alt" content="Smoke Monkey Canvas visual multi-agent AI workspace and MCP orchestrator" />
   <meta property="og:site_name" content="Smoke Monkey Canvas" />
+  <meta property="og:locale" content="en_US" />
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://rajdeepdevelopment.github.io/smoke-monkey-canvas/" />
-  <meta name="twitter:title" content="Smoke Monkey Canvas | Autonomous Spatial Multi-Agent AI Workspace" />
-  <meta name="twitter:description" content="Deploy, orchestrate, and chat with autonomous AI agents on an infinite spatial canvas. 100% local SQLite persistence, MCP servers, and instant NPX launch." />
+  <meta name="twitter:title" content="Smoke Monkey Canvas — Local-First Visual Multi-Agent AI &amp; MCP Workspace" />
+  <meta name="twitter:description" content="Self-hosted TypeScript multi-agent swarm canvas with local SQLite persistence, MCP tool integration, cron jobs, and instant NPX launch." />
   <meta name="twitter:image" content="https://rajdeepdevelopment.github.io/smoke-monkey-canvas/assets/smoke-monkey-banner.png" />
   <meta name="twitter:creator" content="@RajdeepDevelopment" />
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="assets/smoke-monkey-mascot.png" />
+  <link rel="icon" type="image/png" href="assets/mascot-64.png" />
   <link rel="apple-touch-icon" href="assets/smoke-monkey-mascot.png" />
 
-  <!-- Schema.org SoftwareApplication JSON-LD -->
+  <!-- Schema.org Structured Data (JSON-LD) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Smoke Monkey Canvas",
-    "operatingSystem": "Cross-platform (macOS, Linux, Windows)",
-    "applicationCategory": "DeveloperApplication",
-    "applicationSubCategory": "Artificial Intelligence & Multi-Agent Workspace",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    },
-    "description": "Visual multi-agent spatial workspace for Smoke Monkey Harness. Deploy, schedule, and chat with autonomous AI agents on an infinite canvas with local SQLite persistence and MCP server integrations.",
-    "screenshot": "https://rajdeepdevelopment.github.io/smoke-monkey-canvas/assets/smoke-monkey-banner.png",
-    "softwareVersion": "1.3.1",
-    "author": {
-      "@type": "Person",
-      "name": "Rajdeep Sadhu",
-      "url": "https://github.com/RajdeepDevelopment"
-    }
-  }
-  </script>
-
-  <!-- Schema.org FAQPage JSON-LD -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
+    "@graph": [
       {
-        "@type": "Question",
-        "name": "How do I run Smoke Monkey Canvas instantly with NPX?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Simply execute 'npx smoke-monkey-canvas' in your terminal. It will start the server and automatically launch the web interface in your browser at http://localhost:3333. You can also run it continuously as a background daemon using 'npx smoke-monkey-canvas --daemon'."
+        "@type": "WebSite",
+        "@id": "https://rajdeepdevelopment.github.io/smoke-monkey-canvas/#website",
+        "name": "Smoke Monkey Canvas",
+        "url": "https://rajdeepdevelopment.github.io/smoke-monkey-canvas/",
+        "description": "Local-first visual multi-agent AI workspace and Model Context Protocol (MCP) orchestrator built on Smoke Monkey Harness."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://rajdeepdevelopment.github.io/smoke-monkey-canvas/#software",
+        "name": "Smoke Monkey Canvas",
+        "alternateName": ["@smoke-monkey/canvas", "smoke-monkey-canvas"],
+        "url": "https://rajdeepdevelopment.github.io/smoke-monkey-canvas/",
+        "downloadUrl": "https://rajdeepdevelopment.github.io/smoke-monkey-canvas/download.html",
+        "operatingSystem": "macOS, Windows, Linux, Docker",
+        "applicationCategory": "DeveloperApplication",
+        "applicationSubCategory": "AI Agent Orchestration & Visual MCP Workspace",
+        "softwareVersion": "1.4.1",
+        "license": "https://github.com/RajdeepDevelopment/smoke-monkey-canvas/blob/main/LICENSE.md",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Local-first TypeScript visual multi-agent workspace built on Smoke Monkey Harness. Orchestrate AI agent swarms on an infinite canvas with SQLite chat persistence, cron scheduling, and Model Context Protocol (MCP) tools.",
+        "screenshot": "https://rajdeepdevelopment.github.io/smoke-monkey-canvas/assets/smoke-monkey-banner.png",
+        "image": "https://rajdeepdevelopment.github.io/smoke-monkey-canvas/assets/smoke-monkey-banner.png",
+        "featureList": [
+          "Infinite drag-and-drop spatial canvas for multi-agent swarms",
+          "Zero-native-dependency SQLite persistence with multi-turn chat sessions",
+          "Isolated cron job scheduling for autonomous background AI agents",
+          "Visual Model Context Protocol (MCP) stdio and SSE server manager",
+          "Built-in canvas-mcp stdio server for Claude Code, Cursor, and Antigravity",
+          "Multi-provider LLM support including Ollama, OpenAI, Anthropic, Gemini, Groq, DeepSeek, and NVIDIA NIM",
+          "Native Tauri desktop apps for macOS, Windows, and Linux"
+        ],
+        "sameAs": [
+          "https://github.com/RajdeepDevelopment/smoke-monkey-canvas",
+          "https://www.npmjs.com/package/@smoke-monkey/canvas",
+          "https://hub.docker.com/r/rajdeepsadhu/smoke-monkey-canvas",
+          "https://smokemonkey.in/solutions/multi-agent-swarm-canvas"
+        ],
+        "author": {
+          "@type": "Person",
+          "name": "Rajdeep Sadhu",
+          "url": "https://github.com/RajdeepDevelopment"
         }
       },
       {
-        "@type": "Question",
-        "name": "Does Smoke Monkey Canvas run locally?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes! Smoke Monkey Canvas runs 100% locally with zero cloud lock-in. Agent states, chat conversations, and node coordinates are persisted locally in SQLite (~/.smoke-monkey/canvas.db)."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Can I deploy Smoke Monkey Canvas via Docker?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes! A multi-stage production Dockerfile and Docker Compose configuration are included. Running 'docker compose up -d' launches the canvas web application and an isolated PostgreSQL MCP database on port 15432."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What AI model providers and MCP servers are supported?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "It supports NVIDIA NIM, OpenAI, Anthropic Claude, Google Gemini, Groq, DeepSeek, OpenRouter, and local Ollama models. Any stdio or SSE Model Context Protocol (MCP) server can be attached directly to agents."
+        "@type": "SoftwareSourceCode",
+        "@id": "https://rajdeepdevelopment.github.io/smoke-monkey-canvas/#source",
+        "name": "RajdeepDevelopment/smoke-monkey-canvas",
+        "codeRepository": "https://github.com/RajdeepDevelopment/smoke-monkey-canvas",
+        "programmingLanguage": ["TypeScript", "React", "Rust"],
+        "runtimePlatform": "Node.js 22+",
+        "targetProduct": {
+          "@id": "https://rajdeepdevelopment.github.io/smoke-monkey-canvas/#software"
         }
       }
     ]
@@ -106,13 +109,16 @@
   <style>
     :root {
       --bg: #07090e;
+      --bg-elev: #0b0f19;
       --card-bg: rgba(15, 23, 42, 0.7);
-      --border: rgba(56, 189, 248, 0.15);
+      --border: rgba(56, 189, 248, 0.16);
+      --border-strong: rgba(56, 189, 248, 0.35);
       --primary: #06b6d4;
       --primary-glow: #22d3ee;
       --accent: #10b981;
       --text: #f8fafc;
       --text-muted: #94a3b8;
+      --text-dim: #64748b;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -122,25 +128,82 @@
       line-height: 1.6;
       overflow-x: hidden;
     }
+    .skip {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--primary-glow);
+      color: #041016;
+      padding: 8px 14px;
+      font-weight: 700;
+      z-index: 100;
+    }
+    .skip:focus { left: 12px; top: 12px; border-radius: 6px; }
+    nav.topnav {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 16px;
+    }
+    .brand img { border-radius: 8px; display: block; }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover,
+    .nav-links a[aria-current="page"] { color: var(--text); }
+    .nav-btn {
+      padding: 7px 14px;
+      border-radius: 7px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      color: var(--text) !important;
+      font-weight: 600 !important;
+    }
+    .nav-btn:hover { border-color: var(--primary); }
+
     .hero {
       position: relative;
-      padding: 60px 20px 40px;
+      padding: 40px 20px 36px;
       text-align: center;
       background: radial-gradient(circle at 50% 20%, rgba(6, 182, 212, 0.12) 0%, transparent 60%);
     }
     .banner-img {
       max-width: 1000px;
       width: 100%;
+      height: auto;
       border-radius: 12px;
       border: 1px solid var(--border);
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 30px rgba(6, 182, 212, 0.2);
-      margin: 30px auto;
+      margin: 28px auto 0;
       display: block;
     }
     .badge {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 8px;
       padding: 4px 12px;
       background: rgba(6, 182, 212, 0.1);
       border: 1px solid rgba(6, 182, 212, 0.3);
@@ -151,33 +214,34 @@
       margin-bottom: 16px;
     }
     h1 {
-      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      font-size: clamp(2.1rem, 4.6vw, 3.5rem);
       font-weight: 800;
       letter-spacing: -0.02em;
-      line-height: 1.15;
-      margin-bottom: 20px;
+      line-height: 1.14;
+      max-width: 920px;
+      margin: 0 auto 18px;
       background: linear-gradient(135deg, #ffffff 40%, var(--primary-glow) 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
     .subtitle {
-      font-size: clamp(1.05rem, 2vw, 1.25rem);
+      font-size: clamp(1.02rem, 1.9vw, 1.2rem);
       color: var(--text-muted);
-      max-width: 780px;
-      margin: 0 auto 30px;
+      max-width: 800px;
+      margin: 0 auto 28px;
     }
     .cta-row {
       display: flex;
       justify-content: center;
       gap: 14px;
       flex-wrap: wrap;
-      margin-bottom: 40px;
+      margin-bottom: 34px;
     }
     .btn {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 12px 24px;
+      padding: 12px 22px;
       border-radius: 8px;
       font-size: 15px;
       font-weight: 700;
@@ -186,12 +250,12 @@
       cursor: pointer;
     }
     .btn-primary {
-      background: linear-gradient(135deg, #0891b2, #06b6d4);
-      color: #0b0f19;
-      box-shadow: 0 4px 20px rgba(6, 182, 212, 0.4);
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #04100c;
+      box-shadow: 0 4px 20px rgba(16, 185, 129, 0.35);
     }
     .btn-primary:hover {
-      box-shadow: 0 6px 25px rgba(6, 182, 212, 0.6);
+      box-shadow: 0 6px 25px rgba(16, 185, 129, 0.55);
       transform: translateY(-2px);
     }
     .btn-secondary {
@@ -205,7 +269,7 @@
     }
     .terminal-box {
       max-width: 680px;
-      margin: 0 auto 50px;
+      margin: 0 auto 28px;
       background: #0d1117;
       border: 1px solid var(--border);
       border-radius: 10px;
@@ -215,15 +279,68 @@
       font-size: 14px;
       color: #38bdf8;
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      overflow-x: auto;
     }
     .terminal-box span.prompt { color: #64748b; user-select: none; }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    section.block {
+      margin: 64px auto;
+    }
+    .section-head {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--primary-glow);
+      margin-bottom: 8px;
+    }
+    h2 {
+      font-size: clamp(1.5rem, 3vw, 2.15rem);
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+    .section-desc {
+      max-width: 740px;
+      margin: 0 auto;
+      color: var(--text-muted);
+      font-size: 15.5px;
+    }
+
+    .summary-card {
+      background: rgba(13, 20, 36, 0.85);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 28px;
+      max-width: 960px;
+      margin: 36px auto 0;
+    }
+    .summary-card h2 {
+      font-size: 1.35rem;
+      margin-bottom: 10px;
+    }
+    .summary-card p {
+      color: #cbd5e1;
+      font-size: 15.5px;
+      margin-bottom: 14px;
+    }
+    .summary-card p:last-child { margin-bottom: 0; }
+
     .features-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
       gap: 20px;
-      max-width: 1100px;
-      margin: 40px auto 60px;
-      padding: 0 20px;
     }
     .feature-card {
       background: var(--card-bg);
@@ -238,98 +355,400 @@
       border-color: var(--primary);
       transform: translateY(-4px);
     }
-    .feature-icon { font-size: 28px; margin-bottom: 12px; }
+    .feature-icon { font-size: 26px; margin-bottom: 10px; }
     .feature-card h3 { font-size: 18px; margin-bottom: 8px; color: #fff; }
-    .feature-card p { font-size: 14px; color: var(--text-muted); line-height: 1.5; }
+    .feature-card p { font-size: 14.5px; color: var(--text-muted); line-height: 1.55; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.88em;
+      background: rgba(56, 189, 248, 0.1);
+      color: #7dd3fc;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--card-bg);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 14.5px;
+    }
+    th, td {
+      padding: 14px 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      vertical-align: top;
+    }
+    th {
+      background: rgba(15, 23, 42, 0.9);
+      color: var(--text);
+      font-weight: 700;
+    }
+    td { color: var(--text-muted); }
+    td strong { color: var(--text); }
+    tr:last-child td { border-bottom: none; }
+
+    .quickstart-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .code-card {
+      background: #0d1117;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px;
+    }
+    .code-card h3 {
+      font-size: 16.5px;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+    .code-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+    .code-card pre {
+      background: #06090f;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 8px;
+      padding: 12px 14px;
+      overflow-x: auto;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      color: #38bdf8;
+      line-height: 1.5;
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 14px;
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .faq-item {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 22px;
+    }
+    .faq-item h3 {
+      font-size: 16.5px;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .faq-item p {
+      font-size: 14.5px;
+      color: var(--text-muted);
+    }
+
     footer {
       border-top: 1px solid rgba(255, 255, 255, 0.08);
       padding: 40px 20px;
       text-align: center;
       font-size: 14px;
       color: var(--text-muted);
+      margin-top: 72px;
     }
     footer a { color: var(--primary-glow); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    .sep { margin: 0 8px; color: var(--text-dim); }
   </style>
 </head>
 <body>
-  <header class="hero">
-    <div class="badge" style="display:inline-flex;align-items:center;gap:8px;">
-      <img src="assets/smoke-monkey-mascot.png" alt="Smoke Monkey Mascot" width="22" height="22" style="border-radius:6px;display:block;" />
-      <span>Smoke Monkey Canvas v1.3.2</span>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <nav class="topnav" aria-label="Primary">
+    <a href="index.html" class="brand">
+      <img src="assets/mascot-64.png" alt="Smoke Monkey Canvas logo" width="32" height="32" />
+      <span>Smoke Monkey Canvas</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" aria-current="page">Overview</a>
+      <a href="download.html">Download</a>
+      <a href="deploy.html">Cloud Deploy</a>
+      <a href="https://smokemonkey.in/solutions/multi-agent-swarm-canvas" target="_blank" rel="noopener noreferrer">Official Site</a>
+      <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas" class="nav-btn" target="_blank" rel="noopener noreferrer">★ GitHub</a>
     </div>
-    <h1>Autonomous Spatial Multi-Agent Workspace</h1>
+  </nav>
+
+  <header class="hero">
+    <div class="badge">
+      <img src="assets/mascot-64.png" alt="Smoke Monkey mascot" width="22" height="22" style="border-radius:6px;display:block;" />
+      <span>Open-Source TypeScript Workspace · v1.4.1</span>
+    </div>
+    <h1>Local-First Visual Multi-Agent AI &amp; MCP Workspace</h1>
     <p class="subtitle">
-      Deploy, schedule, and orchestrate unlimited autonomous AI agents on an infinite visual canvas.
-      Powered by Smoke Monkey Harness with local SQLite persistence, MCP servers, and native desktop apps.
+      Deploy, schedule, and orchestrate autonomous AI agent swarms on an infinite spatial canvas.
+      Built on Smoke Monkey Harness with zero-native-dependency SQLite persistence, visual MCP server management, and native desktop apps.
     </p>
 
-    <div class="terminal-box">
-      <span class="prompt">$</span> npx smoke-monkey-canvas --daemon<br>
-      <span style="color:#10b981;">✔ Smoke Monkey Canvas active at http://localhost:3333</span>
+    <div class="terminal-box" aria-label="Quick start command">
+      <span class="prompt">$</span> npx @smoke-monkey/canvas start<br />
+      <span style="color:#10b981;">✔ Smoke Monkey Canvas daemon running at http://127.0.0.1:3333</span>
     </div>
 
     <div class="cta-row">
-      <a href="download.html" class="btn btn-primary" style="background: linear-gradient(135deg, #10b981, #059669); color: #04100c;">
-        ⬇️ Download Desktop App
-      </a>
-      <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas" class="btn btn-secondary">
-        ★ View on GitHub
-      </a>
-      <a href="deploy.html" class="btn btn-secondary">
-        ☁️ Cloud Deploy
-      </a>
+      <a href="download.html" class="btn btn-primary">⬇️ Download Desktop App</a>
+      <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">★ View on GitHub</a>
+      <a href="deploy.html" class="btn btn-secondary">☁️ Self-Host &amp; Cloud Deploy</a>
     </div>
 
-    <img src="assets/smoke-monkey-banner.png" alt="Smoke Monkey Canvas Interface — Spatial Multi-Agent Workspace" class="banner-img" />
+    <img
+      src="assets/smoke-monkey-banner.png"
+      alt="Smoke Monkey Canvas spatial multi-agent AI workspace showing connected agents, live streaming logs, and MCP tools"
+      width="1376"
+      height="768"
+      fetchpriority="high"
+      class="banner-img"
+    />
   </header>
 
-  <main>
-    <section class="features-grid">
-      <div class="feature-card">
-        <div class="feature-icon">🗺️</div>
-        <h3>Infinite Spatial Canvas</h3>
-        <p>Pan, zoom, drag, and connect AI agents spatially with real-time multi-agent orchestration and status badges.</p>
+  <main id="main" class="container">
+    <section class="summary-card" aria-labelledby="what-is-heading">
+      <h2 id="what-is-heading">What is Smoke Monkey Canvas?</h2>
+      <p>
+        <strong>Smoke Monkey Canvas</strong> (<code>@smoke-monkey/canvas</code>) is a self-hosted, open-source TypeScript developer workspace for building and monitoring multi-agent AI systems on an infinite drag-and-drop canvas. Every agent node runs inside an isolated runtime with its own system prompt, LLM provider, working directory, Model Context Protocol (MCP) tools, reusable skills, and cron schedule.
+      </p>
+      <p>
+        Instead of juggling single-threaded terminal agent loops or losing state when a script exits, Canvas stores all agents, zones, encrypted API keys, and multi-turn chat sessions locally in Node.js built-in <code>node:sqlite</code>—giving you a visual multi-agent IDE with zero cloud lock-in.
+      </p>
+    </section>
+
+    <section class="block" aria-labelledby="capabilities-heading">
+      <div class="section-head">
+        <span class="eyebrow">Architecture &amp; Features</span>
+        <h2 id="capabilities-heading">Built for Local Multi-Agent Orchestration</h2>
+        <p class="section-desc">
+          Everything runs from one lightweight Node.js 22+ process (or native Tauri desktop binary) powered by <a href="https://github.com/RajdeepDevelopment/smoke-monkey-harness" style="color:var(--primary-glow);" target="_blank" rel="noopener noreferrer">smoke-monkey-harness</a>.
+        </p>
       </div>
 
-      <div class="feature-card">
-        <div class="feature-icon">⚡</div>
-        <h3>Instant NPX &amp; Daemon Mode</h3>
-        <p>Run directly via <code>npx smoke-monkey-canvas</code> or fork into background daemon mode with automatic browser pop.</p>
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🗺️</div>
+          <h3>Infinite Multi-Agent Swarm Canvas</h3>
+          <p>Arrange agents into spatial zones, wire delegation connections between supervisor and worker agents, and inspect live run status across your entire workspace.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🔌</div>
+          <h3>Visual MCP Client &amp; Built-In Server</h3>
+          <p>Attach any stdio or SSE Model Context Protocol (MCP) server per agent—or run <code>npx @smoke-monkey/canvas mcp</code> so Claude Code, Cursor, or Antigravity control your canvas.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">⏰</div>
+          <h3>Isolated Cron-Scheduled Agents</h3>
+          <p>Schedule recurring autonomous runs with standard cron expressions. Cron executions log to isolated <code>cron_*</code> threads so background jobs never pollute interactive chats.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🗄️</div>
+          <h3>Zero-Native-Deps SQLite Memory</h3>
+          <p>Uses Node.js built-in <code>node:sqlite</code> at <code>~/.smoke-monkey/canvas.db</code> for persistent multi-turn chat sessions, workspace coordinates, and encrypted API keys—no C++ build tools needed.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🌊</div>
+          <h3>Real-Time WebSocket Tool Streaming</h3>
+          <p>Watch reasoning tokens, file edits, bash tool calls, and delegation events stream in real time over authenticated WebSockets and REST APIs.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">💻</div>
+          <h3>Desktop App, NPX CLI &amp; Docker</h3>
+          <p>Launch instantly with <code>npx @smoke-monkey/canvas start</code>, install the native <a href="download.html" style="color:var(--primary-glow);">macOS/Windows/Linux Tauri desktop app</a>, or self-host via <a href="deploy.html" style="color:var(--primary-glow);">Docker</a>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="compare-heading">
+      <div class="section-head">
+        <span class="eyebrow">Why Visual &amp; Local-First</span>
+        <h2 id="compare-heading">How Smoke Monkey Canvas Compares</h2>
+        <p class="section-desc">
+          Designed for developers who want a visual TypeScript alternative to terminal-only loops and cloud-hosted workflow builders.
+        </p>
       </div>
 
-      <div class="feature-card">
-        <div class="feature-icon">🐳</div>
-        <h3>Production Docker &amp; Compose</h3>
-        <p>Deploy in seconds with Docker Compose. Includes isolated SQLite data volumes and dedicated PostgreSQL MCP services on port 15432.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Capability</th>
+              <th>Terminal Agent Loops</th>
+              <th>Cloud Agent Builders</th>
+              <th>Smoke Monkey Canvas</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Multi-agent spatial visibility</strong></td>
+              <td>Single terminal pane per process</td>
+              <td>Browser flowchart in vendor cloud</td>
+              <td><strong>Infinite spatial canvas + zone presets</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Data &amp; API key residency</strong></td>
+              <td>Local files / ephemeral memory</td>
+              <td>Vendor servers &amp; hosted DB</td>
+              <td><strong>100% local SQLite (encrypted keys at rest)</strong></td>
+            </tr>
+            <tr>
+              <td><strong>MCP integration</strong></td>
+              <td>Manual JSON per CLI tool</td>
+              <td>Limited hosted connectors</td>
+              <td><strong>Per-agent stdio/SSE MCP + canvas-mcp server</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Scheduled background runs</strong></td>
+              <td>External crontab scripts</td>
+              <td>Paid cloud tier limits</td>
+              <td><strong>Built-in cron scheduler with isolated threads</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Packaging</strong></td>
+              <td>CLI only</td>
+              <td>SaaS subscription</td>
+              <td><strong>NPX CLI, native Tauri desktop app &amp; Docker</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="quickstart-heading">
+      <div class="section-head">
+        <span class="eyebrow">Get Started in Seconds</span>
+        <h2 id="quickstart-heading">Run Locally, in Desktop, or via MCP</h2>
+        <p class="section-desc">
+          Requires Node.js 22+ for NPX/CLI usage, or zero runtime prerequisites with the standalone desktop installers.
+        </p>
       </div>
 
-      <div class="feature-card">
-        <div class="feature-icon">🔌</div>
-        <h3>Model Context Protocol (MCP)</h3>
-        <p>Integrate any custom stdio or SSE MCP server. Paste Claude Desktop or Cursor configurations directly to import instantly.</p>
+      <div class="quickstart-grid">
+        <div class="code-card">
+          <h3>1. Instant NPX Background Daemon</h3>
+          <p>Start the local server on <code>127.0.0.1:3333</code> and open the spatial workspace in your browser.</p>
+          <pre>npx @smoke-monkey/canvas start
+npx @smoke-monkey/canvas status
+npx @smoke-monkey/canvas logs -f</pre>
+        </div>
+
+        <div class="code-card">
+          <h3>2. Attach Canvas as an MCP Server</h3>
+          <p>Let Claude Code, Cursor, or Antigravity spawn agents, arrange zones, and delegate tasks programmatically.</p>
+          <pre>{
+  "mcpServers": {
+    "smoke-monkey-canvas": {
+      "command": "npx",
+      "args": ["-y", "@smoke-monkey/canvas", "mcp"]
+    }
+  }
+}</pre>
+        </div>
+
+        <div class="code-card">
+          <h3>3. Self-Host with Docker</h3>
+          <p>Run the multi-arch container (<code>linux/amd64</code> &amp; <code>linux/arm64</code>) with persistent SQLite storage.</p>
+          <pre>docker run -d \
+  --name smoke-monkey-canvas \
+  -p 3333:3333 -e HOST=0.0.0.0 \
+  -v smoke_canvas_data:/app/data \
+  rajdeepsadhu/smoke-monkey-canvas:latest</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="providers-heading">
+      <div class="section-head">
+        <span class="eyebrow">Bring Your Own Models</span>
+        <h2 id="providers-heading">Supported LLM Providers &amp; Local Models</h2>
+        <p class="section-desc">
+          Mix and match providers per agent—pair a local Ollama model for file triage with Anthropic Claude, OpenAI, Google Gemini, Groq, DeepSeek, OpenRouter, or NVIDIA NIM for reasoning.
+        </p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Provider</th>
+              <th>Environment Variable</th>
+              <th>Use Case on Canvas</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Ollama (Local)</strong></td>
+              <td>No API key required</td>
+              <td>100% offline coding, RAG, and privacy-sensitive tasks</td>
+            </tr>
+            <tr>
+              <td><strong>Anthropic Claude &amp; OpenAI</strong></td>
+              <td><code>ANTHROPIC_API_KEY</code> / <code>OPENAI_API_KEY</code></td>
+              <td>Architect &amp; supervisor agents, multi-step tool orchestration</td>
+            </tr>
+            <tr>
+              <td><strong>Google Gemini &amp; NVIDIA NIM</strong></td>
+              <td><code>GEMINI_API_KEY</code> / <code>NVIDIA_API_KEY</code></td>
+              <td>Long-context codebase analysis and high-throughput workers</td>
+            </tr>
+            <tr>
+              <td><strong>Groq, DeepSeek &amp; OpenRouter</strong></td>
+              <td><code>GROQ_API_KEY</code> / <code>DEEPSEEK_API_KEY</code> / <code>OPENROUTER_API_KEY</code></td>
+              <td>Low-latency cron agents and flexible model routing</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="faq-heading">
+      <div class="section-head">
+        <span class="eyebrow">Frequently Asked Questions</span>
+        <h2 id="faq-heading">Common Questions About Smoke Monkey Canvas</h2>
       </div>
 
-      <div class="feature-card">
-        <div class="feature-icon">⏰</div>
-        <h3>Autonomous Cron Scheduling</h3>
-        <p>Set custom cron expressions for background agent tasks without polluting interactive multi-turn chat threads.</p>
-      </div>
-
-      <div class="feature-card">
-        <div class="feature-icon">🔒</div>
-        <h3>100% Local &amp; Private</h3>
-        <p>Zero cloud lock-in. All agent definitions, settings, encrypted API keys, and chat sessions are stored locally in SQLite.</p>
+      <div class="faq-list">
+        <article class="faq-item">
+          <h3>How do I run Smoke Monkey Canvas with NPX?</h3>
+          <p>Run <code>npx @smoke-monkey/canvas start</code> in any terminal with Node.js 22 or newer. It boots the local server on <code>http://127.0.0.1:3333</code>, generates a per-install auth token, and opens the workspace in your browser.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Does Smoke Monkey Canvas run 100% locally?</h3>
+          <p>Yes. Agents, chat sessions, node coordinates, skills, and encrypted provider API keys are stored locally in SQLite (<code>~/.smoke-monkey/canvas.db</code>). Nothing is sent to a Smoke Monkey cloud backend.</p>
+        </article>
+        <article class="faq-item">
+          <h3>What is the difference between Smoke Monkey Harness and Smoke Monkey Canvas?</h3>
+          <p><a href="https://github.com/RajdeepDevelopment/smoke-monkey-harness" style="color:var(--primary-glow);" target="_blank" rel="noopener noreferrer">Smoke Monkey Harness</a> is the underlying TypeScript AI agent runtime and state machine. <strong>Smoke Monkey Canvas</strong> is the visual spatial workspace, SQLite session store, cron scheduler, MCP manager, and desktop app built on top of it.</p>
+        </article>
+        <article class="faq-item">
+          <h3>What license does Smoke Monkey Canvas use?</h3>
+          <p>Smoke Monkey Canvas is released under the <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/blob/main/LICENSE.md" style="color:var(--primary-glow);" target="_blank" rel="noopener noreferrer">Sustainable Use License (SUL)</a>. It is free for personal projects, academic research, and internal business use; offering it as a commercial hosted SaaS requires a commercial license.</p>
+        </article>
       </div>
     </section>
   </main>
 
   <footer>
-    <p>Smoke Monkey Canvas is built with ❤️ by <a href="https://github.com/RajdeepDevelopment">Rajdeep Sadhu (RajdeepDevelopment)</a>.</p>
+    <p>Smoke Monkey Canvas is built by <a href="https://github.com/RajdeepDevelopment" target="_blank" rel="noopener noreferrer">Rajdeep Sadhu (RajdeepDevelopment)</a>.</p>
     <p style="margin-top:8px;">
-      <a href="deploy.html">Deploy to the cloud</a> ·
-      <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas">Source</a>
+      <a href="index.html">Overview</a><span class="sep">·</span>
+      <a href="download.html">Download Desktop</a><span class="sep">·</span>
+      <a href="deploy.html">Cloud Deploy</a><span class="sep">·</span>
+      <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas" target="_blank" rel="noopener noreferrer">GitHub</a><span class="sep">·</span>
+      <a href="https://www.npmjs.com/package/@smoke-monkey/canvas" target="_blank" rel="noopener noreferrer">npm</a><span class="sep">·</span>
+      <a href="https://hub.docker.com/r/rajdeepsadhu/smoke-monkey-canvas" target="_blank" rel="noopener noreferrer">Docker Hub</a><span class="sep">·</span>
+      <a href="https://smokemonkey.in" target="_blank" rel="noopener noreferrer">smokemonkey.in</a>
     </p>
-    <p style="margin-top:8px;">Released under the Sustainable Use License · Multi-Agent Spatial Workspace</p>
+    <p style="margin-top:8px;">Released under the <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/blob/main/LICENSE.md" target="_blank" rel="noopener noreferrer">Sustainable Use License</a></p>
   </footer>
 </body>
 </html>

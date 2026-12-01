@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://rajdeepdevelopment.github.io/smoke-monkey-canvas/</loc>
-    <lastmod>2026-10-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://rajdeepdevelopment.github.io/smoke-monkey-canvas/download.html</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://rajdeepdevelopment.github.io/smoke-monkey-canvas/deploy.html</loc>
-    <lastmod>2026-10-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-01</lastmod>
   </url>
 </urlset>

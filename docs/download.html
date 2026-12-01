@@ -3,26 +3,78 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Download Smoke Monkey Canvas | macOS, Windows & Linux Desktop</title>
-  
-  <meta name="title" content="Download Smoke Monkey Canvas Desktop App" />
-  <meta name="description" content="Download Smoke Monkey Canvas for macOS, Windows, and Linux. Standalone native desktop app with multi-agent spatial canvas, local SQLite runtime, and MCP tool execution." />
-  <meta name="keywords" content="download smoke monkey canvas, smoke monkey desktop, mac dmg, windows installer, linux appimage, ai agent canvas" />
-  <meta name="author" content="RajdeepDevelopment" />
+  <title>Download Smoke Monkey Canvas Desktop App | macOS, Windows &amp; Linux AI Agent Workspace</title>
+
+  <meta name="title" content="Download Smoke Monkey Canvas Desktop App | macOS, Windows &amp; Linux" />
+  <meta name="description" content="Download Smoke Monkey Canvas v1.4.1 for macOS (Apple Silicon .dmg), Windows (.exe/.msi), and Linux (.AppImage/.deb/.rpm). Native local-first AI multi-agent &amp; MCP desktop app." />
+  <meta name="keywords" content="download smoke monkey canvas, local ai agent desktop app, tauri multi-agent workspace, mcp desktop client macos windows linux, npx @smoke-monkey/canvas" />
+  <meta name="author" content="Rajdeep Sadhu (RajdeepDevelopment)" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="theme-color" content="#08090d" />
   <link rel="canonical" href="https://rajdeepdevelopment.github.io/smoke-monkey-canvas/download.html" />
 
   <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://rajdeepdevelopment.github.io/smoke-monkey-canvas/download.html" />
-  <meta property="og:title" content="Download Smoke Monkey Canvas Desktop" />
-  <meta property="og:description" content="Direct 1-click downloads for macOS (.dmg), Windows (.exe), and Linux (.AppImage)." />
+  <meta property="og:title" content="Download Smoke Monkey Canvas Desktop App (macOS, Windows, Linux)" />
+  <meta property="og:description" content="Download Smoke Monkey Canvas v1.4.1 for macOS (.dmg), Windows (.exe / .msi), and Linux (.AppImage / .deb / .rpm) or run with npx @smoke-monkey/canvas." />
   <meta property="og:image" content="https://rajdeepdevelopment.github.io/smoke-monkey-canvas/assets/smoke-monkey-banner.png" />
+  <meta property="og:image:width" content="1376" />
+  <meta property="og:image:height" content="768" />
+  <meta property="og:site_name" content="Smoke Monkey Canvas" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Download Smoke Monkey Canvas Desktop App" />
+  <meta name="twitter:description" content="Native Tauri desktop installers for macOS, Windows, and Linux — local-first multi-agent AI &amp; MCP workspace." />
+  <meta name="twitter:image" content="https://rajdeepdevelopment.github.io/smoke-monkey-canvas/assets/smoke-monkey-banner.png" />
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="assets/smoke-monkey-mascot.png" />
+  <link rel="icon" type="image/png" href="assets/mascot-64.png" />
   <link rel="apple-touch-icon" href="assets/smoke-monkey-mascot.png" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Smoke Monkey Canvas Desktop",
+        "operatingSystem": "macOS, Windows, Linux",
+        "applicationCategory": "DeveloperApplication",
+        "softwareVersion": "1.4.1",
+        "downloadUrl": "https://rajdeepdevelopment.github.io/smoke-monkey-canvas/download.html",
+        "license": "https://github.com/RajdeepDevelopment/smoke-monkey-canvas/blob/main/LICENSE.md",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Rajdeep Sadhu",
+          "url": "https://github.com/RajdeepDevelopment"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Overview",
+            "item": "https://rajdeepdevelopment.github.io/smoke-monkey-canvas/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Download Desktop App",
+            "item": "https://rajdeepdevelopment.github.io/smoke-monkey-canvas/download.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 
   <style>
     :root {
@@ -449,16 +501,17 @@
 <body>
 
   <!-- Navigation -->
-  <nav>
+  <nav aria-label="Primary">
     <a href="index.html" class="brand">
-      <img src="assets/smoke-monkey-mascot.png" alt="Smoke Monkey" />
+      <img src="assets/mascot-64.png" alt="Smoke Monkey Canvas" width="32" height="32" />
       <span>Smoke Monkey Canvas</span>
     </a>
     <div class="nav-links">
       <a href="index.html" class="nav-link">Overview</a>
-      <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas#readme" class="nav-link" target="_blank">Docs</a>
-      <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases" class="nav-link" target="_blank">Releases</a>
-      <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas" class="nav-btn" target="_blank">★ Star on GitHub</a>
+      <a href="download.html" class="nav-link" aria-current="page">Download</a>
+      <a href="deploy.html" class="nav-link">Cloud Deploy</a>
+      <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases" class="nav-link" target="_blank" rel="noopener noreferrer">Releases</a>
+      <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas" class="nav-btn" target="_blank" rel="noopener noreferrer">★ Star on GitHub</a>
     </div>
   </nav>
 
@@ -466,18 +519,18 @@
   <main>
     <div class="badge">
       <span class="badge-dot"></span>
-      <span>Latest Release: v1.3.2</span>
+      <span>Latest Release: v1.4.1</span>
     </div>
 
     <h1>Download Desktop App</h1>
     <p class="lead">
-      Experience the multi-agent spatial workspace as a native standalone desktop app.
-      Zero configuration, 100% local SQLite runtime, and offline privacy.
+      Run the Smoke Monkey Canvas multi-agent AI &amp; MCP workspace as a native standalone desktop app.
+      Zero configuration, local <code>node:sqlite</code> runtime, and complete offline privacy.
     </p>
 
     <!-- Auto-Detected One-Click Hero Button -->
     <div class="hero-download-box" id="heroBox">
-      <a id="primaryDownloadBtn" href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.3.2/Smoke-Monkey-Canvas-1.3.2-mac-arm64.dmg" class="hero-btn">
+      <a id="primaryDownloadBtn" href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.4.1/Smoke.Monkey.Canvas_1.4.1_aarch64.dmg" class="hero-btn">
         <svg id="primaryIcon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
           <!-- Default Mac Apple SVG -->
           <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.61-.75 1.04-1.8 0.92-2.85-.9.04-2 .6-2.65 1.34-.56.63-1.04 1.68-.92 2.71.99.08 2.03-.45 2.65-1.2z"/>
@@ -487,9 +540,9 @@
       <div class="hero-meta">
         <span id="primaryArch">Apple Silicon (M1/M2/M3/M4)</span>
         <span>•</span>
-        <span>v1.3.2 (~11 MB)</span>
+        <span>v1.4.1</span>
         <span>•</span>
-        <span>100% Free & Open Source</span>
+        <span>Sustainable Use License</span>
       </div>
     </div>
 
@@ -514,17 +567,17 @@
           Native Cocoa window, macOS system menu bar, keyboard shortcuts, and full terminal PTY emulation.
         </p>
         <div class="card-actions">
-          <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.3.2/Smoke-Monkey-Canvas-1.3.2-mac-arm64.dmg" class="btn-download primary-card-btn">
+          <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.4.1/Smoke.Monkey.Canvas_1.4.1_aarch64.dmg" class="btn-download primary-card-btn">
             <span>Apple Silicon (.dmg)</span>
-            <span class="btn-tag">11 MB</span>
+            <span class="btn-tag">aarch64</span>
           </a>
-          <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.3.2/Smoke-Monkey-Canvas-1.3.2-mac-arm64.zip" class="btn-download">
-            <span>Portable Archive (.zip)</span>
-            <span class="btn-tag">10 MB</span>
+          <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.4.1/Smoke.Monkey.Canvas_aarch64.app.tar.gz" class="btn-download">
+            <span>App Archive (.app.tar.gz)</span>
+            <span class="btn-tag">macOS</span>
           </a>
         </div>
         <div class="card-meta">
-          <span>⚡ Universal M-Series & Intel support</span>
+          <span>⚡ Native Apple Silicon Tauri bundle</span>
         </div>
       </div>
 
@@ -546,17 +599,17 @@
           Standalone setup with WebView2 accelerated graphics, PowerShell agent daemon, and tray integration.
         </p>
         <div class="card-actions">
-          <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/latest/download/Smoke-Monkey-Canvas-x64-setup.exe" class="btn-download primary-card-btn" id="winInstallerBtn">
+          <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.4.1/Smoke.Monkey.Canvas_1.4.1_x64-setup.exe" class="btn-download primary-card-btn" id="winInstallerBtn">
             <span>Windows Installer (.exe)</span>
             <span class="btn-tag">x64</span>
           </a>
-          <a href="https://raw.githubusercontent.com/RajdeepDevelopment/smoke-monkey-canvas/main/install-windows.ps1" class="btn-download">
-            <span>1-Click PowerShell Script</span>
-            <span class="btn-tag">.ps1</span>
+          <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.4.1/Smoke.Monkey.Canvas_1.4.1_x64_en-US.msi" class="btn-download">
+            <span>MSI Package (.msi)</span>
+            <span class="btn-tag">x64</span>
           </a>
         </div>
         <div class="card-meta">
-          <span>🛡️ Signed NSIS Installer</span>
+          <span>🛡️ NSIS &amp; MSI Installers</span>
         </div>
       </div>
 
@@ -576,20 +629,20 @@
           </div>
         </div>
         <p class="card-desc">
-          Universal standalone AppImage and Debian package with native WebKitGTK spatial canvas rendering.
+          Universal standalone AppImage, Debian, and RPM packages with native WebKitGTK spatial canvas rendering.
         </p>
         <div class="card-actions">
-          <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/latest/download/Smoke-Monkey-Canvas-amd64.AppImage" class="btn-download primary-card-btn" id="linuxAppImageBtn">
+          <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.4.1/Smoke.Monkey.Canvas_1.4.1_amd64.AppImage" class="btn-download primary-card-btn" id="linuxAppImageBtn">
             <span>Universal AppImage</span>
             <span class="btn-tag">x86_64</span>
           </a>
-          <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/latest/download/smoke-monkey-canvas_amd64.deb" class="btn-download" id="linuxDebBtn">
+          <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.4.1/Smoke.Monkey.Canvas_1.4.1_amd64.deb" class="btn-download" id="linuxDebBtn">
             <span>Debian Package (.deb)</span>
             <span class="btn-tag">Ubuntu/Debian</span>
           </a>
         </div>
         <div class="card-meta">
-          <span>🐧 No root permissions required</span>
+          <span>🐧 Also available as <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.4.1/Smoke.Monkey.Canvas-1.4.1-1.x86_64.rpm" style="color:var(--primary-glow);text-decoration:none;">.rpm</a></span>
         </div>
       </div>
 
@@ -600,9 +653,9 @@
       <div class="cli-header">
         <div class="cli-title">⚡ Or install via Terminal in 5 seconds</div>
         <div class="cli-tabs">
-          <button class="cli-tab-btn active" onclick="switchCli('mac')">macOS / Linux</button>
-          <button class="cli-tab-btn" onclick="switchCli('win')">Windows</button>
-          <button class="cli-tab-btn" onclick="switchCli('npx')">NPX Instant</button>
+          <button class="cli-tab-btn active" onclick="switchCli('mac', this)">macOS / Linux</button>
+          <button class="cli-tab-btn" onclick="switchCli('win', this)">Windows</button>
+          <button class="cli-tab-btn" onclick="switchCli('npx', this)">NPX Instant</button>
         </div>
       </div>
 
@@ -616,8 +669,8 @@
   <!-- Footer -->
   <footer>
     <p>
-      Smoke Monkey Canvas is released under the <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/blob/main/LICENSE.md" target="_blank">MIT License</a>.
-      Crafted with precision for autonomous AI engineering.
+      Smoke Monkey Canvas is released under the <a href="https://github.com/RajdeepDevelopment/smoke-monkey-canvas/blob/main/LICENSE.md" target="_blank" rel="noopener noreferrer">Sustainable Use License</a>.
+      <a href="index.html">Overview</a> · <a href="deploy.html">Cloud Deploy</a> · <a href="https://smokemonkey.in" target="_blank" rel="noopener noreferrer">smokemonkey.in</a>
     </p>
   </footer>
 
@@ -638,14 +691,14 @@
     if (isWin) {
       document.getElementById('cardWin').classList.add('recommended');
       document.getElementById('badgeWin').style.display = 'inline-block';
-      primaryBtn.href = "https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/latest/download/Smoke-Monkey-Canvas-x64-setup.exe";
+      primaryBtn.href = "https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.4.1/Smoke.Monkey.Canvas_1.4.1_x64-setup.exe";
       primaryText.textContent = "Download for Windows (.exe)";
       primaryArch.textContent = "Windows 10 / 11 64-bit";
       document.getElementById('primaryIcon').innerHTML = `<path d="M0 3.449L9.75 2.1v9.451H0V3.449zm0 17.102L9.75 21.9v-9.45H0v8.101zm10.75 1.448l13.25 1.901V12.45h-13.25v9.549zM24 0L10.75 1.901V11.55H24V0z"/>`;
     } else if (isLinux) {
       document.getElementById('cardLinux').classList.add('recommended');
       document.getElementById('badgeLinux').style.display = 'inline-block';
-      primaryBtn.href = "https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/latest/download/Smoke-Monkey-Canvas-amd64.AppImage";
+      primaryBtn.href = "https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.4.1/Smoke.Monkey.Canvas_1.4.1_amd64.AppImage";
       primaryText.textContent = "Download for Linux (.AppImage)";
       primaryArch.textContent = "Universal Linux x86_64";
       document.getElementById('primaryIcon').innerHTML = `<path d="M12.002 0c-3.14 0-5.69 2.55-5.69 5.69 0 1.25.4 2.41 1.08 3.35C5.812 10.38 4.7 13.06 4.7 16.14c0 3.31 1.57 6.2 3.96 7.42.34.18.73.28 1.13.28 1.44 0 2.21-1.34 2.21-1.34s.77 1.34 2.21 1.34c.4 0 .79-.1 1.13-.28 2.39-1.22 3.96-4.11 3.96-7.42 0-3.08-1.11-5.76-2.69-7.1 0.68-.94 1.08-2.1 1.08-3.35 0-3.14-2.55-5.69-5.688-5.69zm-1.8 4.2c.4 0 .7.3.7.7s-.3.7-.7.7-.7-.3-.7-.7.3-.7.7-.7zm3.6 0c.4 0 .7.3.7.7s-.3.7-.7.7-.7-.3-.7-.7.3-.7.7-.7z"/>`;
@@ -653,7 +706,7 @@
       // Default macOS
       document.getElementById('cardMac').classList.add('recommended');
       document.getElementById('badgeMac').style.display = 'inline-block';
-      primaryBtn.href = "https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.3.2/Smoke-Monkey-Canvas-1.3.2-mac-arm64.dmg";
+      primaryBtn.href = "https://github.com/RajdeepDevelopment/smoke-monkey-canvas/releases/download/v1.4.1/Smoke.Monkey.Canvas_1.4.1_aarch64.dmg";
       primaryText.textContent = "Download for macOS (.dmg)";
       primaryArch.textContent = "Apple Silicon (M1/M2/M3/M4)";
     }
@@ -662,12 +715,12 @@
     const snippets = {
       mac: 'curl -fsSL https://raw.githubusercontent.com/RajdeepDevelopment/smoke-monkey-canvas/main/install.sh | bash',
       win: 'irm https://raw.githubusercontent.com/RajdeepDevelopment/smoke-monkey-canvas/main/install-windows.ps1 | iex',
-      npx: 'npx smoke-monkey-canvas'
+      npx: 'npx @smoke-monkey/canvas start'
     };
 
-    function switchCli(type) {
-      document.querySelectorAll('.cli-tab-btn').forEach(btn => btn.classList.remove('active'));
-      event.target.classList.add('active');
+    function switchCli(type, btn) {
+      document.querySelectorAll('.cli-tab-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
       document.getElementById('cliCommand').textContent = snippets[type];
       document.getElementById('copyBtn').textContent = 'Copy';
     }
